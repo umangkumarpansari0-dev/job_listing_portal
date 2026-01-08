@@ -7,7 +7,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "npx nodemon server.js"
   },
-  "author": "",
+  "author": "Umang Kumar Pansari",
   "license": "ISC",
   "dependencies": {
     "bcrypt": "^5.0.0",
